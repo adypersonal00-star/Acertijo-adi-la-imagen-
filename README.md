@@ -1,1 +1,1 @@
-# Acertijo-adi-la-imagen-
+Esto es un sitio web dedicado a acertijos de imágenes se compartirán muchos acertijos en imágenes y tendrán que hacer los pasos indicados debajo de las imágenes o arriba de las imágenes para poder descifrar el acertijo # Acertijo-adi-la-imagen-
